@@ -18,9 +18,11 @@
 ## 설치
 
 ```bash
-claude plugin marketplace add <이 폴더 경로>
+claude plugin marketplace add joshyeom/motionize-anything
 claude plugin install motionize-anything@motionize-anything
 ```
+
+- 이 저장소를 내려받아 고치면서 쓰는 개발용 설치는 `claude plugin marketplace add <이 폴더 경로>` 로 합니다.
 
 설치하면 `motionize-anything` 스킬이 보입니다. "사용법 모션 영상 만들어줘", "모션 ppt로 설명해줘" 같은 요청에 스킬이 실행됩니다.
 
